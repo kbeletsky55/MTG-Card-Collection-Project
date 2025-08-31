@@ -1,0 +1,105 @@
+{
+    "cards": [
+        {
+            "abilities": ["FLYING"],
+            "colour": ["WHITE"],
+            "cost": 4,
+            "name": "Star Charter",
+            "power": 3,
+            "type": "CREATURE",
+            "toughness": 1
+        },
+        {
+            "colour": ["GREEN"],
+            "effects": "Target creature gets +4/+4 until end of turn",
+            "cost": 2,
+            "name": "Titanic Growth",
+            "type": "SPELL"
+        },
+        {
+            "abilities": ["FLYING"],
+            "colour": ["BLACK"],
+            "cost": 8,
+            "name": "Archon of Cruelty",
+            "power": 6,
+            "type": "CREATURE",
+            "toughness": 6
+        },
+        {
+            "abilities": ["FLASH"],
+            "colour": [
+                "BLUE",
+                "GREEN"
+            ],
+            "cost": 3,
+            "name": "Bounding Krasis",
+            "power": 3,
+            "type": "CREATURE",
+            "toughness": 3
+        },
+        {
+            "colour": ["RED"],
+            "effects": "Deals 3 damage to any target",
+            "cost": 1,
+            "name": "Chain Lightning",
+            "type": "SPELL"
+        }
+    ],
+    "decks": [
+        {
+            "cards": [{
+                "colour": ["GREEN"],
+                "effects": "Target creature gets +4/+4 until end of turn",
+                "cost": 2,
+                "name": "Titanic Growth",
+                "type": "SPELL"
+            }],
+            "name": "Green Deck"
+        },
+        {
+            "cards": [{
+                "colour": ["RED"],
+                "effects": "Deals 3 damage to any target",
+                "cost": 1,
+                "name": "Chain Lightning",
+                "type": "SPELL"
+            }],
+            "name": "Red Deck"
+        },
+        {
+            "cards": [],
+            "name": "Blue Deck"
+        },
+        {
+            "cards": [{
+                "abilities": ["FLYING"],
+                "colour": ["BLACK"],
+                "cost": 8,
+                "name": "Archon of Cruelty",
+                "power": 6,
+                "type": "CREATURE",
+                "toughness": 6
+            }],
+            "name": "Black Deck"
+        },
+        {
+            "cards": [],
+            "name": "White Deck"
+        },
+        {
+            "cards": [{
+                "abilities": ["FLASH"],
+                "colour": [
+                    "BLUE",
+                    "GREEN"
+                ],
+                "cost": 3,
+                "name": "Bounding Krasis",
+                "power": 3,
+                "type": "CREATURE",
+                "toughness": 3
+            }],
+            "name": "Green/Blue Deck"
+        }
+    ]
+}

@@ -1,0 +1,41 @@
+{
+    "cards": [
+        {
+            "abilities": ["FLYING"],
+            "colour": ["WHITE"],
+            "cost": 4,
+            "name": "Star Charter",
+            "power": 3,
+            "type": "CREATURE",
+            "toughness": 1
+        },
+        {
+            "colour": [
+                "RED",
+                "GREEN"
+            ],
+            "effects": "Lightning Bolt deals 3 damage to target creature or player.",
+            "cost": 1,
+            "name": "Lightning Bolt",
+            "type": "SPELL"
+        }
+    ],
+    "decks": [
+        {
+            "cards": [{
+                "abilities": ["FLYING"],
+                "colour": ["WHITE"],
+                "cost": 4,
+                "name": "Star Charter",
+                "power": 3,
+                "type": "CREATURE",
+                "toughness": 1
+            }],
+            "name": "White Deck"
+        },
+        {
+            "cards": [],
+            "name": "Black/Blue Deck"
+        }
+    ]
+}

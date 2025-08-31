@@ -1,0 +1,24 @@
+{
+    "cards": [],
+    "decks": [{
+        "cards": [
+            {
+                "abilities": ["REACH"],
+                "colour": ["RED"],
+                "cost": 3,
+                "name": "Test Creature",
+                "power": 4,
+                "type": "CREATURE",
+                "toughness": 5
+            },
+            {
+                "colour": ["BLUE"],
+                "effects": "Effects",
+                "cost": 3,
+                "name": "Test Spell",
+                "type": "SPELL"
+            }
+        ],
+        "name": "Red/Blue Deck"
+    }]
+}
